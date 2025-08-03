@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.log
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Docker
+cua-docker/__pycache__/
+cua-docker/*.pyc
+cua-docker/*.pyo
+cua-docker/*.egg-info/
+cua-docker/debug_screenshot.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+debug_screenshot.png
+
+# Deprecated/legacy or unused files
+main.py
+prompt/
+resources/
+
+# Misc
+*.swp
+*.swo
+
+# Packages
+/dist
+/build
